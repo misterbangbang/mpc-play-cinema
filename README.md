@@ -22,8 +22,8 @@ MPC PLAY Cinema convierte la MPC Live III en un reproductor multimedia independi
 
 1. Descarga el archivo **MPC_PLAY_Cinema_0.3_LiveIII.zip** desde [Releases](https://github.com/misterbangbang/mpc-play-cinema/releases).
 2. Abre o extrae el ZIP en el ordenador. Copia solo la carpeta `Launchers/MPC PLAY Cinema 03` dentro de la carpeta `Launchers` del USB o SD, conservando otros lanzadores.
-3. Expulsa la unidad con seguridad. Conéctala a la MPC; utiliza el menú **Enhancements / Launchers** de un sistema que ya tenga esa funcionalidad disponible.
-4. Guarda tu proyecto musical y baja el volumen. Abre **Cinema 0.3 (guardar)**.
+3. Expulsa la unidad con seguridad y conéctala a la MPC. En **Menu > Preferences > Enhancements**, activa **Enable Enhancements** y **Launchers** si todavía no lo están.
+4. Guarda tu proyecto musical y baja el volumen. Abre el menú **Mode** (botón MENU de la MPC) y pasa las páginas del menú con las flechas de navegación de la pantalla hasta llegar a la **última página**. Allí encontrarás el icono **Cinema 0.3 (guardar)** junto a los demás launchers. Púlsalo para iniciar el reproductor.
 5. Pulsa **Destino WAV**, elige una carpeta Samples de tu SD/SSD/USB (puedes crearla por elección expresa) y confirma **Guardar aqui**.
 6. Selecciona una película o **Prueba incluida**. Toca la pantalla para mostrar los controles. Pulsa REC, y luego STOP para guardar el audio sin parar el vídeo.
 7. Regresa al explorador y a MPC. Carga el WAV desde el Browser de MPC.
@@ -44,8 +44,8 @@ MPC PLAY Cinema is an independent standalone media player and movie-audio sampli
 
 1. Download **MPC_PLAY_Cinema_0.3_LiveIII.zip** from [Releases](https://github.com/misterbangbang/mpc-play-cinema/releases).
 2. Open/extract the ZIP on your computer. Copy only `Launchers/MPC PLAY Cinema 03` into `Launchers` on your USB or SD. Keep your other launchers untouched.
-3. Safely eject and connect to the MPC. This project requires the existing **Enhancements / Launchers** facility; it does not install it.
-4. Save your music project and reduce playback volume. Open **Cinema 0.3 (guardar)**.
+3. Safely eject and connect to the MPC. In **Menu > Preferences > Enhancements**, switch on **Enable Enhancements** and **Launchers** if not already enabled. This project uses the existing feature; it does not install it.
+4. Save your music project and reduce playback volume. Open the **Mode menu** (MPC MENU button) and use the on-screen navigation arrows to move through its pages to the **last page**. Look for **Cinema 0.3 (guardar)** alongside the other custom launchers and tap it.
 5. Select **Destino WAV** (WAV destination), browse your storage, and confirm **Guardar aqui** (save here) in your Samples folder.
 6. Choose a video. Touch the screen for playback controls; press **REC**, then **STOP** to capture the decoded sound to WAV without stopping the video. The notification disappears automatically.
 7. Use **Peliculas** to return to the file browser and **Volver a MPC** to return to the MPC music environment. Load the sample through the MPC Browser.
