@@ -1,0 +1,12 @@
+# Local diagnostics, media & machine-specific configuration
+**/cinema*.txt
+**/reproduccion.txt
+**/diagnostico.txt
+**/sample-folder.txt
+**/bin/
+**/Videos/
+Source/*.tar.xz
+Source/*.tar.gz
+Source/*-rebuilt
+*.wav
+*.zip

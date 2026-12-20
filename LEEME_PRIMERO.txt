@@ -1,0 +1,61 @@
+MPC PLAY CINEMA 0.3 — REC / SAMPLE
+Akai MPC Live III standalone · MPC firmware 3.11
+
+La version 0.2 fue validada en la MPC del usuario: explorador, imagen,
+audio, barra y controles. Esta 0.3 la conserva como base, con REC/STOP
+independiente para capturar audio a WAV sin parar la pelicula.
+
+INSTALACION SEPARADA
+1. Guarda tu proyecto musical y conserva la 0.2 y tus plugins MODUX/VST.
+2. Del ZIP copia SOLO Launchers/MPC PLAY Cinema 03 dentro de I:\Launchers.
+   Alternativa: extrae el ZIP en el PC y ejecuta PREPARAR_USB.cmd.
+   No reemplaces Launchers entero; no hace falta copiar Source ni Docs.
+3. Expulsa con seguridad el USB, conecta a MPC y abre Cinema 0.3 (guardar).
+   Se utiliza el mismo mecanismo temporal de pantalla y audio de la 0.2.
+
+CONFIGURACION INICIAL (solo una vez)
+- En el explorador toca Destino WAV.
+- Elige tu disco interno por su nombre de volumen.
+- Abre la carpeta Samples que utilizas en el disco y pulsa Guardar aqui.
+  Si no existe y deseas crearla, usa Crear Samples dentro del disco y
+  confirma Guardar aqui. No se formatea ni borra nada.
+- El destino queda asociado a Cinema 0.3 en sample-folder.txt del USB.
+  Si cambias de SSD, nombre de volumen o ruta, selecciona de nuevo.
+- Vuelve a elegir la pelicula; PRUEBA.mp4 esta incluida.
+
+GRABAR
+1. Durante la pelicula toca la pantalla para mostrar los controles.
+2. Desplaza la barra al punto deseado, pulsa REC (rojo).
+3. Sigue viendo la pelicula. Los controles se ocultan a los 5 s; se sigue
+   capturando mientras hay audio real y el video sigue reproduciendose.
+4. Toca otra vez la pantalla para mostrar los controles y pulsa STOP
+   en el mismo recuadro rojo (no es la salida del reproductor).
+5. La pelicula continua; aparece Guardado: Cinema_fecha_hora_num.wav
+   cuando la escritura y la cabecera WAV han sido finalizadas.
+   El aviso se oculta en 3,5 segundos.
+6. Puedes grabar otro fragmento. Los nombres se generan sin sobrescribir.
+7. Regresa a MPC con Peliculas > Volver a MPC. Abre Browser y tu SSD,
+   entra a Samples y carga el nuevo WAV en el proyecto (o Sample Edit).
+
+AUDIO Y COMPORTAMIENTO
+- PCM WAV 16 bits, frecuencia y canales de la salida de audio del motor.
+  Captura digital antes de atenuacion/volumen; no usa microfono.
+- Mono/estereo comprobados en emulacion. Si ALSA negocia mas canales, el
+  WAV conserva esos canales; la importacion MPC requiere comprobarse.
+- En pausa no se captura audio nuevo. Saltar durante una captura puede
+  unir distintos fragmentos; para cortes precisos busca antes de REC.
+- Al salir normalmente o finalizar la pelicula se finaliza la captura.
+  Evita desconectar el disco durante la grabacion o forzar el apagado.
+- Si no hay audio o no elegiste destino valido, se muestra un aviso y no
+  se inicia captura. Si falta espacio se avisa de WAV parcial/error.
+- No se abre ni controla el sampler de Akai durante la pelicula.
+  El WAV se guarda y puede cargarse despues desde el Browser.
+- Como en 0.2, los controles se ocultan automaticamente y el explorador
+  tiene una salida por inactividad de 90 s; session limitada a 8 h.
+
+DIAGNOSTICO
+Si hay errores, en CMD de Windows:
+  type "I:\Launchers\MPC PLAY Cinema 03\cinema03.txt"
+Hay registro de destino, inicio REC, bytes guardados y nombre completo.
+No borres la 0.2: conserva la version estable. La 0.3 es nueva prueba
+de hardware, no una modificacion del firmware ni de los proyectos VST.
