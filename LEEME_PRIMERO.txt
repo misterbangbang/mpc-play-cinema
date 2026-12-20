@@ -10,7 +10,12 @@ INSTALACION SEPARADA
 2. Del ZIP copia SOLO Launchers/MPC PLAY Cinema 03 dentro de I:\Launchers.
    Alternativa: extrae el ZIP en el PC y ejecuta PREPARAR_USB.cmd.
    No reemplaces Launchers entero; no hace falta copiar Source ni Docs.
-3. Expulsa con seguridad el USB, conecta a MPC y abre Cinema 0.3 (guardar).
+3. Expulsa con seguridad el USB y conectalo a la MPC.
+4. En Menu > Preferences > Enhancements activa Enable Enhancements y
+   Launchers si no estaban activados.
+5. Pulsa MENU para abrir el menu Mode y pasa las paginas con las flechas
+   de navegacion de pantalla hasta la ULTIMA PAGINA. Alli encontraras el
+   icono Cinema 0.3 (guardar), junto a los otros launchers. Pulsalo.
    Se utiliza el mismo mecanismo temporal de pantalla y audio de la 0.2.
 
 CONFIGURACION INICIAL (solo una vez)
